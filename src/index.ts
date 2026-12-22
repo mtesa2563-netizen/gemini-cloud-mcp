@@ -83,7 +83,7 @@ function createServer(env: Env) {
         const answer = await callGemini(
           env,
           prompt,
-          model || "gemini-flash-latest"
+          model || "gemini-3.5-flash-lite"
         );
 
         return {
